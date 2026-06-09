@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paws & Tails Pet Shop | Everything Your Pet Needs</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Shop the best quality pet food, premium accessories, and grooming essentials for dogs, cats, birds, and small pets at Paws & Tails Pet Shop.">
+  <meta name="keywords" content="pet store, pet shop, dog food, cat food, pet accessories, dog leash, pet toys, puppy food">
+  
+  <!-- Favicon placeholder (Font Awesome Paw icon styling or public favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+
+  <!-- Link to External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <i class="fa-solid fa-paw"></i>
+        <span>Paws & Tails</span>
+      </a>
+      
+      <!-- Primary Navigation Links -->
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home" class="nav-item active">Home</a></li>
+          <li><a href="#pet-food" class="nav-item">Pet Food</a></li>
+          <li><a href="#accessories" class="nav-item">Accessories</a></li>
+          <li><a href="#about" class="nav-item">About</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Navigation Controls -->
+      <div class="nav-actions">
+        <button class="cart-icon-btn" id="open-cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-shopping-basket"></i>
+          <span class="cart-badge" id="cart-counter">0</span>
+        </button>
+        <button class="mobile-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Banner Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content fade-in">
+          <span class="badge"><i class="fa-solid fa-sparkles"></i> Welcome to Paws & Tails</span>
+          <h1>Everything Your <span>Pet Needs</span>, All in One Place.</h1>
+          <p>Order quality, organic pet food and top-tier accessories for dogs, cats, birds, and other furry friends. Enjoy free delivery on orders over $49!</p>
+          <a href="#pet-food" class="cta-btn">
+            <span>Shop Now</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+        </div>
+        <div class="hero-image-container fade-in delay-2">
+          <div class="hero-image-bg"></div>
+          <img src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&q=80&w=800" alt="Happy golden retriever dog wearing accessory" class="hero-image">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Pet Food Section -->
+    <section id="pet-food" class="section">
+      <div class="section-header fade-in">
+        <h2>Premium Pet Food</h2>
+        <p>Nutritious and balanced meals designed to keep your pets active, healthy, and happy.</p>
+      </div>
+      
+      <div class="products-grid fade-in delay-1">
+        <!-- Card 1: Dog Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">Best Seller</span>
+            <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=500" alt="Nutritious Dog Food Bowl" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Premium Dog Food</h3>
+            <span class="product-price">$24.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-dog" 
+                    data-name="Premium Dog Food" 
+                    data-price="24.99" 
+                    data-image="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Cat Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1569591159212-b02ea8a9f239?auto=format&fit=crop&q=80&w=500" alt="Nutritious Cat Food Bowl" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Gourmet Cat Food</h3>
+            <span class="product-price">$19.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-cat" 
+                    data-name="Gourmet Cat Food" 
+                    data-price="19.99" 
+                    data-image="https://images.unsplash.com/photo-1569591159212-b02ea8a9f239?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Bird Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&q=80&w=500" alt="Natural Bird Seeds" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Organic Bird Food</h3>
+            <span class="product-price">$12.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-bird" 
+                    data-name="Organic Bird Food" 
+                    data-price="12.99" 
+                    data-image="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Fish Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&q=80&w=500" alt="Premium Fish Flakes" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Tropical Fish Food</h3>
+            <span class="product-price">$8.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-fish" 
+                    data-name="Tropical Fish Food" 
+                    data-price="8.99" 
+                    data-image="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Rabbit Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&q=80&w=500" alt="Healthy Rabbit Pellets" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Healthy Rabbit Food</h3>
+            <span class="product-price">$14.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-rabbit" 
+                    data-name="Healthy Rabbit Food" 
+                    data-price="14.99" 
+                    data-image="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Puppy Food -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">New</span>
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=500" alt="Growth formula puppy food" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Growth Puppy Food</h3>
+            <span class="product-price">$22.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="food-puppy" 
+                    data-name="Growth Puppy Food" 
+                    data-price="22.99" 
+                    data-image="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Pet Accessories Section -->
+    <section id="accessories" class="section">
+      <div class="section-header fade-in">
+        <h2>Stylish Pet Accessories</h2>
+        <p>Premium bedding, gear, carrier bags, and toys to give your pets the comfort and fun they deserve.</p>
+      </div>
+
+      <div class="products-grid fade-in delay-1">
+        <!-- Card 1: Dog Leash -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&q=80&w=500" alt="Heavy duty dog leash" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Heavy-Duty Dog Leash</h3>
+            <span class="product-price">$15.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-leash" 
+                    data-name="Heavy-Duty Dog Leash" 
+                    data-price="15.99" 
+                    data-image="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Pet Bed -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">Highly Rated</span>
+            <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&q=80&w=500" alt="Soft orthopaedic pet bed" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Orthopedic Pet Bed</h3>
+            <span class="product-price">$39.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-bed" 
+                    data-name="Orthopedic Pet Bed" 
+                    data-price="39.99" 
+                    data-image="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Food Bowl -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&q=80&w=500" alt="Eco friendly double pet bowl" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Double Food Bowl</h3>
+            <span class="product-price">$9.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-bowl" 
+                    data-name="Double Food Bowl" 
+                    data-price="9.99" 
+                    data-image="https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Pet Toys -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&q=80&w=500" alt="Interactive pet chew toys" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Interactive Pet Toys</h3>
+            <span class="product-price">$11.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-toys" 
+                    data-name="Interactive Pet Toys" 
+                    data-price="11.99" 
+                    data-image="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Pet Carrier -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&q=80&w=500" alt="Comfortable pet travel backpack carrier" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Premium Pet Carrier</h3>
+            <span class="product-price">$49.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-carrier" 
+                    data-name="Premium Pet Carrier" 
+                    data-price="49.99" 
+                    data-image="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Grooming Kit -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=500" alt="Professional Pet Grooming Brush Kit" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Deluxe Grooming Kit</h3>
+            <span class="product-price">$29.99</span>
+            <button class="add-to-cart-btn" 
+                    data-id="acc-grooming" 
+                    data-name="Deluxe Grooming Kit" 
+                    data-price="29.99" 
+                    data-image="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=500">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. About Us Section -->
+    <section id="about" class="section about">
+      <div class="about-content">
+        <div class="about-img-container fade-in">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&q=80&w=800" alt="Group of happy dogs and cats" class="about-img">
+        </div>
+        <div class="about-text fade-in delay-2">
+          <span class="badge"><i class="fa-solid fa-heart"></i> Our Story</span>
+          <h3>Passionate About Pets Since 2018</h3>
+          <p>At **Paws & Tails**, we believe that pets are more than just animals—they are family. Our mission is to provide pet parents with the healthiest food and the highest quality accessories to ensure their companions lead happy, thriving lives.</p>
+          <p>We work directly with certified nutritionists and quality gear manufacturers to stock items that are safe, durable, and highly beneficial. Your pet's well-being is always our top priority.</p>
+          
+          <div class="about-features">
+            <div class="feature-box">
+              <i class="fa-solid fa-truck-fast"></i>
+              <h4>Fast Delivery</h4>
+              <p>Free and prompt standard delivery for all orders over $49.</p>
+            </div>
+            <div class="feature-box">
+              <i class="fa-solid fa-award"></i>
+              <h4>Top Quality</h4>
+              <p>100% certified organic foods and heavy-duty, safe accessories.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="section">
+      <div class="section-header fade-in">
+        <h2>Get In Touch</h2>
+        <p>Have a question about our products or need help with an order? Drop us a message below.</p>
+      </div>
+
+      <div class="contact-container">
+        <!-- Contact Info Cards -->
+        <div class="contact-info fade-in">
+          <h3>Contact Details</h3>
+          <p>Feel free to reach out to us during business hours. We're here to assist you and your furry friend!</p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h5>Our Store</h5>
+                <p>123 Pet Paradise St, New York, NY</p>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <h5>Call Us</h5>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <h5>Email Us</h5>
+                <p>support@pawstails.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-card fade-in delay-1">
+          <form id="contact-form" novalidate>
+            <div class="form-group" id="name-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="Your Name" required>
+              <span class="form-error">Please enter your full name.</span>
+            </div>
+
+            <div class="form-group" id="email-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="name@example.com" required>
+              <span class="form-error">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group" id="message-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-control" placeholder="How can we help you and your pet?" required></textarea>
+              <span class="form-error">Please enter a message.</span>
+            </div>
+
+            <button type="submit" class="submit-btn" id="contact-submit-btn">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shopping Cart Side Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay">
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-header">
+        <h3><i class="fa-solid fa-shopping-basket"></i> Your Cart</h3>
+        <button class="close-cart-btn" id="close-cart-btn" aria-label="Close cart">&times;</button>
+      </div>
+
+      <!-- Drawer Content (Scrollable list of items) -->
+      <div class="cart-items-container" id="cart-items-list">
+        <!-- JS will populate items here dynamically -->
+        <div class="empty-cart-message">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <p>Your shopping cart is empty</p>
+        </div>
+      </div>
+
+      <!-- Drawer Footer -->
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Subtotal:</span>
+          <span class="cart-total-price" id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-action-buttons">
+          <button class="checkout-btn" id="cart-checkout-btn">Proceed to Checkout</button>
+          <button class="clear-cart-btn" id="cart-clear-btn">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Success Modal (Popup Dialog) -->
+  <div class="modal-overlay" id="success-modal-overlay">
+    <div class="success-modal">
+      <div class="modal-icon-container" id="modal-icon-container">
+        <i class="fa-solid fa-check" id="modal-icon"></i>
+      </div>
+      <h3 id="modal-title">Success!</h3>
+      <p id="modal-message">Your request has been successfully processed.</p>
+      <button class="modal-close-btn" id="modal-close-btn">Close</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4><i class="fa-solid fa-paw"></i> Paws & Tails</h4>
+        <p>Your one-stop destination for quality pet food, beds, travel accessories, and interactive toys.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#pet-food">Pet Food</a></li>
+          <li><a href="#accessories">Accessories</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h5>Shop Categories</h5>
+        <ul>
+          <li><a href="#pet-food">Dog Nutrition</a></li>
+          <li><a href="#pet-food">Cat Treats</a></li>
+          <li><a href="#accessories">Pet Toys</a></li>
+          <li><a href="#accessories">Beds & Comfort</a></li>
+          <li><a href="#accessories">Leashes & Collars</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Paws & Tails Pet Shop. All rights reserved.</p>
+      <p>Designed with <i class="fa-solid fa-heart" style="color: var(--primary);"></i> for pets everywhere.</p>
+    </div>
+  </footer>
+
+  <!-- Link to External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
